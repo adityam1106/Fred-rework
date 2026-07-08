@@ -1,0 +1,391 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FD0010000000000000000001 /* AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000001 /* AppTab.swift */; };
+		FD0010000000000000000002 /* FredApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000002 /* FredApp.swift */; };
+		FD0010000000000000000003 /* FredAppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000003 /* FredAppModel.swift */; };
+		FD0010000000000000000004 /* FredRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000004 /* FredRootView.swift */; };
+		FD0010000000000000000005 /* DomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000005 /* DomainModels.swift */; };
+		FD0010000000000000000006 /* MoneyAmount.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000006 /* MoneyAmount.swift */; };
+		FD0010000000000000000007 /* UnlockLessonRewardUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000007 /* UnlockLessonRewardUseCase.swift */; };
+		FD0010000000000000000008 /* FredModelContainerFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000008 /* FredModelContainerFactory.swift */; };
+		FD0010000000000000000009 /* FredRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000009 /* FredRepository.swift */; };
+		FD0010000000000000000010 /* SwiftDataFredRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000010 /* SwiftDataFredRepository.swift */; };
+		FD0010000000000000000011 /* SwiftDataRecords.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000011 /* SwiftDataRecords.swift */; };
+		FD0010000000000000000012 /* FredComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000012 /* FredComponents.swift */; };
+		FD0010000000000000000013 /* FredTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000013 /* FredTheme.swift */; };
+		FD0010000000000000000014 /* ChildProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000014 /* ChildProfileView.swift */; };
+		FD0010000000000000000015 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000015 /* HomeView.swift */; };
+		FD0010000000000000000016 /* LessonsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000016 /* LessonsView.swift */; };
+		FD0010000000000000000017 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000017 /* OnboardingView.swift */; };
+		FD0010000000000000000018 /* ParentAreaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000018 /* ParentAreaView.swift */; };
+		FD0010000000000000000019 /* RewardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000019 /* RewardsView.swift */; };
+		FD0010000000000000000027 /* WalletView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000027 /* WalletView.swift */; };
+		FD0010000000000000000020 /* AppleSignInService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000020 /* AppleSignInService.swift */; };
+		FD0010000000000000000021 /* CloudKitSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000021 /* CloudKitSyncService.swift */; };
+		FD0010000000000000000022 /* HapticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000022 /* HapticsService.swift */; };
+		FD0010000000000000000023 /* LessonVideoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000023 /* LessonVideoService.swift */; };
+		FD0010000000000000000024 /* SubscriptionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000024 /* SubscriptionService.swift */; };
+		FD0010000000000000000025 /* UnlockLessonRewardUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000025 /* UnlockLessonRewardUseCaseTests.swift */; };
+		FD0010000000000000000028 /* SwiftDataFredRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000028 /* SwiftDataFredRepositoryTests.swift */; };
+		FD0010000000000000000026 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FD0020000000000000000026 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FD0030000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FD0040000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FD0050000000000000000001;
+			remoteInfo = Fred;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FD0020000000000000000001 /* AppTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/AppTab.swift; sourceTree = "<group>"; };
+		FD0020000000000000000002 /* FredApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/FredApp.swift; sourceTree = "<group>"; };
+		FD0020000000000000000003 /* FredAppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/FredAppModel.swift; sourceTree = "<group>"; };
+		FD0020000000000000000004 /* FredRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/FredRootView.swift; sourceTree = "<group>"; };
+		FD0020000000000000000005 /* DomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Models/DomainModels.swift; sourceTree = "<group>"; };
+		FD0020000000000000000006 /* MoneyAmount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Models/MoneyAmount.swift; sourceTree = "<group>"; };
+		FD0020000000000000000007 /* UnlockLessonRewardUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/UseCases/UnlockLessonRewardUseCase.swift; sourceTree = "<group>"; };
+		FD0020000000000000000008 /* FredModelContainerFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data/FredModelContainerFactory.swift; sourceTree = "<group>"; };
+		FD0020000000000000000009 /* FredRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data/FredRepository.swift; sourceTree = "<group>"; };
+		FD0020000000000000000010 /* SwiftDataFredRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data/SwiftDataFredRepository.swift; sourceTree = "<group>"; };
+		FD0020000000000000000011 /* SwiftDataRecords.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data/SwiftDataRecords.swift; sourceTree = "<group>"; };
+		FD0020000000000000000012 /* FredComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/FredComponents.swift; sourceTree = "<group>"; };
+		FD0020000000000000000013 /* FredTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/FredTheme.swift; sourceTree = "<group>"; };
+		FD0020000000000000000014 /* ChildProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ChildProfile/ChildProfileView.swift; sourceTree = "<group>"; };
+		FD0020000000000000000015 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Home/HomeView.swift; sourceTree = "<group>"; };
+		FD0020000000000000000016 /* LessonsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Lessons/LessonsView.swift; sourceTree = "<group>"; };
+		FD0020000000000000000017 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/OnboardingView.swift; sourceTree = "<group>"; };
+		FD0020000000000000000018 /* ParentAreaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/ParentArea/ParentAreaView.swift; sourceTree = "<group>"; };
+		FD0020000000000000000019 /* RewardsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Rewards/RewardsView.swift; sourceTree = "<group>"; };
+		FD0020000000000000000027 /* WalletView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Wallet/WalletView.swift; sourceTree = "<group>"; };
+		FD0020000000000000000020 /* AppleSignInService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/AppleSignInService.swift; sourceTree = "<group>"; };
+		FD0020000000000000000021 /* CloudKitSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/CloudKitSyncService.swift; sourceTree = "<group>"; };
+		FD0020000000000000000022 /* HapticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/HapticsService.swift; sourceTree = "<group>"; };
+		FD0020000000000000000023 /* LessonVideoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/LessonVideoService.swift; sourceTree = "<group>"; };
+		FD0020000000000000000024 /* SubscriptionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/SubscriptionService.swift; sourceTree = "<group>"; };
+		FD0020000000000000000025 /* UnlockLessonRewardUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnlockLessonRewardUseCaseTests.swift; sourceTree = "<group>"; };
+		FD0020000000000000000028 /* SwiftDataFredRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataFredRepositoryTests.swift; sourceTree = "<group>"; };
+		FD0020000000000000000026 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Resources/Assets.xcassets; sourceTree = "<group>"; };
+		FD0020000000000000000100 /* Fred.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fred.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FD0020000000000000000101 /* FredTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FredTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FD0060000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		FD0060000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FD0070000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				FD0070000000000000000002 /* Fred */,
+				FD0070000000000000000003 /* FredTests */,
+				FD0070000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FD0070000000000000000002 /* Fred */ = {
+			isa = PBXGroup;
+			children = (
+				FD0020000000000000000001 /* AppTab.swift */,
+				FD0020000000000000000002 /* FredApp.swift */,
+				FD0020000000000000000003 /* FredAppModel.swift */,
+				FD0020000000000000000004 /* FredRootView.swift */,
+				FD0020000000000000000012 /* FredComponents.swift */,
+				FD0020000000000000000013 /* FredTheme.swift */,
+				FD0020000000000000000005 /* DomainModels.swift */,
+				FD0020000000000000000006 /* MoneyAmount.swift */,
+				FD0020000000000000000007 /* UnlockLessonRewardUseCase.swift */,
+				FD0020000000000000000008 /* FredModelContainerFactory.swift */,
+				FD0020000000000000000009 /* FredRepository.swift */,
+				FD0020000000000000000010 /* SwiftDataFredRepository.swift */,
+				FD0020000000000000000011 /* SwiftDataRecords.swift */,
+				FD0020000000000000000014 /* ChildProfileView.swift */,
+				FD0020000000000000000015 /* HomeView.swift */,
+				FD0020000000000000000016 /* LessonsView.swift */,
+				FD0020000000000000000017 /* OnboardingView.swift */,
+				FD0020000000000000000018 /* ParentAreaView.swift */,
+				FD0020000000000000000019 /* RewardsView.swift */,
+				FD0020000000000000000027 /* WalletView.swift */,
+				FD0020000000000000000020 /* AppleSignInService.swift */,
+				FD0020000000000000000021 /* CloudKitSyncService.swift */,
+				FD0020000000000000000022 /* HapticsService.swift */,
+				FD0020000000000000000023 /* LessonVideoService.swift */,
+				FD0020000000000000000024 /* SubscriptionService.swift */,
+				FD0020000000000000000026 /* Assets.xcassets */,
+			);
+			path = Fred;
+			sourceTree = "<group>";
+		};
+		FD0070000000000000000003 /* FredTests */ = {
+			isa = PBXGroup;
+			children = (
+				FD0020000000000000000025 /* UnlockLessonRewardUseCaseTests.swift */,
+				FD0020000000000000000028 /* SwiftDataFredRepositoryTests.swift */,
+			);
+			path = FredTests;
+			sourceTree = "<group>";
+		};
+		FD0070000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FD0020000000000000000100 /* Fred.app */,
+				FD0020000000000000000101 /* FredTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FD0050000000000000000001 /* Fred */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD0090000000000000000001 /* Build configuration list for PBXNativeTarget "Fred" */;
+			buildPhases = (
+				FD0060000000000000000003 /* Sources */,
+				FD0060000000000000000001 /* Frameworks */,
+				FD0060000000000000000004 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = Fred;
+			productName = Fred;
+			productReference = FD0020000000000000000100 /* Fred.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FD0050000000000000000002 /* FredTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD0090000000000000000002 /* Build configuration list for PBXNativeTarget "FredTests" */;
+			buildPhases = (
+				FD0060000000000000000005 /* Sources */,
+				FD0060000000000000000002 /* Frameworks */,
+				FD0060000000000000000006 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (
+				FD0030000000000000000002 /* PBXTargetDependency */,
+			);
+			name = FredTests;
+			productName = FredTests;
+			productReference = FD0020000000000000000101 /* FredTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FD0040000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					FD0050000000000000000001 = {CreatedOnToolsVersion = 26.5;};
+					FD0050000000000000000002 = {CreatedOnToolsVersion = 26.5; TestTargetID = FD0050000000000000000001;};
+				};
+			};
+			buildConfigurationList = FD0090000000000000000003 /* Build configuration list for PBXProject "Fred" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = FD0070000000000000000001;
+			productRefGroup = FD0070000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FD0050000000000000000001 /* Fred */,
+				FD0050000000000000000002 /* FredTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FD0060000000000000000004 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (FD0010000000000000000026 /* Assets.xcassets in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+		FD0060000000000000000006 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FD0060000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD0010000000000000000001 /* AppTab.swift in Sources */,
+				FD0010000000000000000002 /* FredApp.swift in Sources */,
+				FD0010000000000000000003 /* FredAppModel.swift in Sources */,
+				FD0010000000000000000004 /* FredRootView.swift in Sources */,
+				FD0010000000000000000005 /* DomainModels.swift in Sources */,
+				FD0010000000000000000006 /* MoneyAmount.swift in Sources */,
+				FD0010000000000000000007 /* UnlockLessonRewardUseCase.swift in Sources */,
+				FD0010000000000000000008 /* FredModelContainerFactory.swift in Sources */,
+				FD0010000000000000000009 /* FredRepository.swift in Sources */,
+				FD0010000000000000000010 /* SwiftDataFredRepository.swift in Sources */,
+				FD0010000000000000000011 /* SwiftDataRecords.swift in Sources */,
+				FD0010000000000000000012 /* FredComponents.swift in Sources */,
+				FD0010000000000000000013 /* FredTheme.swift in Sources */,
+				FD0010000000000000000014 /* ChildProfileView.swift in Sources */,
+				FD0010000000000000000015 /* HomeView.swift in Sources */,
+				FD0010000000000000000016 /* LessonsView.swift in Sources */,
+				FD0010000000000000000017 /* OnboardingView.swift in Sources */,
+				FD0010000000000000000018 /* ParentAreaView.swift in Sources */,
+				FD0010000000000000000019 /* RewardsView.swift in Sources */,
+				FD0010000000000000000027 /* WalletView.swift in Sources */,
+				FD0010000000000000000020 /* AppleSignInService.swift in Sources */,
+				FD0010000000000000000021 /* CloudKitSyncService.swift in Sources */,
+				FD0010000000000000000022 /* HapticsService.swift in Sources */,
+				FD0010000000000000000023 /* LessonVideoService.swift in Sources */,
+				FD0010000000000000000024 /* SubscriptionService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD0060000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD0010000000000000000025 /* UnlockLessonRewardUseCaseTests.swift in Sources */,
+				FD0010000000000000000028 /* SwiftDataFredRepositoryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FD0030000000000000000002 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = FD0050000000000000000001 /* Fred */; targetProxy = FD0030000000000000000001 /* PBXContainerItemProxy */; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FD0080000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FD0080000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FD0080000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fred;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fred.stageone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FD0080000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fred;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fred.stageone;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FD0080000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fred.stageone.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fred.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fred";
+			};
+			name = Debug;
+		};
+		FD0080000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fred.stageone.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fred.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fred";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FD0090000000000000000001 /* Build configuration list for PBXNativeTarget "Fred" */ = {isa = XCConfigurationList; buildConfigurations = (FD0080000000000000000003 /* Debug */, FD0080000000000000000004 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		FD0090000000000000000002 /* Build configuration list for PBXNativeTarget "FredTests" */ = {isa = XCConfigurationList; buildConfigurations = (FD0080000000000000000005 /* Debug */, FD0080000000000000000006 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		FD0090000000000000000003 /* Build configuration list for PBXProject "Fred" */ = {isa = XCConfigurationList; buildConfigurations = (FD0080000000000000000001 /* Debug */, FD0080000000000000000002 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = FD0040000000000000000001 /* Project object */;
+}
