@@ -1,3 +1,4 @@
-# Expo HAS CHANGED
+# Fred
 
-Read the exact versioned docs at https://docs.expo.dev/versions/v54.0.0/ before writing any code.
+This repository is a native SwiftUI iOS app. Keep app code in `Fred/`, tests in
+`FredTests/`, and project configuration in `Fred.xcodeproj/`.
